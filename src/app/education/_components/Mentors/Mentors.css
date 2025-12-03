@@ -1,0 +1,13 @@
+/* .keen-slider {
+  overflow: hidden;
+  padding: 0 12px;
+} */
+
+/* .keen-slider__slide {
+  flex: 0 0 auto;
+} */
+
+.mentor-slide {
+  width: 192px !important;  /* force fixed width */
+  flex-shrink: 0;
+}

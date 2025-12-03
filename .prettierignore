@@ -1,0 +1,14 @@
+# Dependency and build outputs
+node_modules
+dist
+.next
+out
+build
+
+# Logs and caches
+*.log
+.cache
+
+# Optional (project-specific)
+coverage
+public

@@ -1,0 +1,141 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+@font-face {
+  font-family: Helvetica;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/HelveticaNeue-Roman.otf") format("opentype");
+}
+@font-face {
+  font-family: "Helvetica";
+  src: url("../assets/fonts/HelveticaNeue-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Helvetica";
+  src: url("../assets/fonts/HelveticaNeue-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Helvetica";
+  src: url("../assets/fonts/HelveticaNeue-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --background: #fefef3;
+  --foreground: #171717;
+  --primary: #2f6ce5;
+  --primaryDark: #495dc6;
+
+  --gray: #939ca3;
+  --gray-dark: #3c3c3c;
+  --gray-darkest: #6d747a;
+  --green-dark: #169462;
+
+  --page-padding-x: 2rem;
+
+  --text-fluid-base: 1rem;
+  --text-fluid-2xl: 1.5rem;
+  --text-fluid-lg: 1.125rem;
+  --text-fluid-3_5xl: 2rem;
+  --text-fluid-4_5xl: 2.5rem;
+  --navbar-height: 3.5rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-dark: var(--primaryDark);
+  --color-gray: var(--gray);
+  --color-gray-dark: var(--gray-dark);
+  --color-gray-darkest: var(--gray-darkest);
+  --color-green-dark: var(--green-dark);
+  --color-white-light: #f0f5ff;
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-helvetica: "Helvetica", sans-serif;
+  --font-inter: "Inter", sans-serif;
+  --font-roboto: "Roboto", sans-serif;
+
+  --text-4_5xl: 2.5rem;
+  /* for responsive text sizes */
+  --text-fluid-xs: 0.75rem;
+  --text-fluid-sm: 0.875rem;
+  --text-fluid-base: var(--text-fluid-base);
+  --text-fluid-lg: var(--text-fluid-lg);
+  --text-fluid-xl: 1.25rem;
+  --text-fluid-2xl: var(--text-fluid-2xl);
+  --text-fluid-3xl: 1.875rem;
+  --text-fluid-heading: 2.125rem;
+  --text-fluid-4xl: 2.25rem;
+  --text-fluid-4_5xl: var(--text-fluid-4_5xl);
+  --text-fluid-3_5xl: var(--text-fluid-3_5xl);
+  --text-fluid-5xl: 3rem;
+
+  /* spacing */
+  --spacing-page-padding-x: var(--page-padding-x);
+  --spacing-nav-height: var(--navbar-height);
+
+  /* color */
+}
+
+.font-inter{
+  font-family: var(--font-inter);
+}
+@media (min-width: 1024px) {
+  :root {
+    --page-padding-x: 80px;
+    --text-fluid-base: 1.5rem;
+    --text-fluid-lg: 1.75rem;
+    --text-fluid-2xl: 2.25rem;
+    --text-fluid-3_5xl: 4rem;
+    --text-fluid-4_5xl: 4.5rem;
+  }
+}
+html{
+  scroll-behavior: smooth;
+}
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--inter)
+}
+button {
+  cursor: pointer;
+}
+
+.ripple {
+  position: absolute;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.2);
+  transform: scale(0);
+  animation: ripple-animation 600ms linear;
+  pointer-events: none;
+  z-index: 0;
+}
+
+@keyframes ripple-animation {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+.scrollbar-hide {
+  -ms-overflow-style: none; 
+  scrollbar-width: none;     
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
